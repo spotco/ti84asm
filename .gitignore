@@ -1,0 +1,22 @@
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.pyc
+
+# Build outputs (assembled .8xp binaries, preview PNGs/GIFs)
+build/
+
+# Copyrighted calculator ROM dumps
+rom/
+
+# Third-party downloadable binaries (see README.md for download links)
+tools/*.exe
+tools/*.8xp
+
+# Generated Cave Noire assets (built from cave-noire-decomp via export_assets_ti84.py)
+include/cavenoire_assets/
+
+# OS / editor noise
+.vscode/
+.DS_Store
+Thumbs.db
